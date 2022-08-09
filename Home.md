@@ -1,5 +1,5 @@
 Welcome to the dotfiles wiki!
 
 
-.nvmrc
+**.nvmrc**
 for updating Node Js 
